@@ -54,7 +54,7 @@ Thank you bow (personality-dependent) → Reset
 ### ✅ Requirements
 
 - Python 2.7
-- NAOqi Python SDK 2.5 — download from [SoftBank Robotics](https://www.softbankrobotics.com/emea/en/support/pepper-naoqi-2-9/downloads-softwares)
+- NAOqi Python SDK 2.5 — download from [SoftBank Robotics](http://doc.aldebaran.com/2-5/dev/python/install_guide.html)
 - `pyliblo` — OSC communication library for GoPro integration
 - Pepper humanoid robot running NAOqi 2.5
 
